@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Padding -->
+    <dimen name="padding_screen">16dp</dimen>
+    <dimen name="padding_screen_horizontal">16dp</dimen>
+    <dimen name="padding_screen_vertical">16dp</dimen>
+    <dimen name="padding_card">16dp</dimen>
+    <dimen name="padding_card_compact">12dp</dimen>
+    <dimen name="padding_button_horizontal">20dp</dimen>
+    <dimen name="padding_button_vertical">12dp</dimen>
+    <dimen name="padding_input_horizontal">12dp</dimen>
+</resources>
