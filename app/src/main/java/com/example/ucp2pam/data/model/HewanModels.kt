@@ -16,3 +16,20 @@ data class HewanRequest(
     val harga: Int,
     val status: String = "tersedia"
 )
+
+data class HewanListResponse(
+    val success: Boolean,
+    val message: String,
+    val data: List<Hewan> = emptyList()
+)
+
+data class HewanDetailResponse(
+    val success: Boolean,
+    val message: String,
+    val data: Hewan? = null
+)
+
+data class BaseResponse(
+    val success: Boolean,
+    val message: String
+)
