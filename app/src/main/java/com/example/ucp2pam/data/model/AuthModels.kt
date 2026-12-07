@@ -16,3 +16,14 @@ data class UserDto(
     val username: String,
     val email: String
 )
+
+data class LoginResponse(
+    val message: String,
+    val token: String?,
+    val user: UserDto? = null
+)
+
+data class RegisterResponse(
+    val message: String,
+    val data: UserDto? = null
+)
