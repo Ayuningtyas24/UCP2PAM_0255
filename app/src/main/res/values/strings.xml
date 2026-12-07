@@ -1,3 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">UCP2PAM</string>
+    <!-- Nama Aplikasi & Navigasi -->
+    <string name="app_name">TernakKU</string>
+    <string name="title_login">Masuk Akun</string>
+    <string name="title_katalog">Katalog Hewan</string>
+    <string name="title_detail_hewan">Detail Hewan</string>
+    <string name="title_tambah_hewan">Tambah Hewan</string>
+    <string name="title_edit_hewan">Edit Hewan</string>
+
+    <!-- Login -->
+    <string name="label_email">Email</string>
+    <string name="label_username">Username</string>
+    <string name="label_password">Password</string>
+    <string name="hint_masukkan_email">Masukkan email terdaftar</string>
+    <string name="hint_masukkan_password">Masukkan password</string>
+    <string name="btn_login">Masuk</string>
+    <string name="btn_logout">Keluar</string>
+    <string name="msg_login_berhasil">Berhasil masuk ke TernakKU</string>
+
+    <!-- Katalog Hewan (CRUDS) -->
+    <string name="hint_cari_hewan">Cari nama atau jenis hewan...</string>
+    <string name="label_nama_hewan">Nama Hewan</string>
+    <string name="label_jenis_hewan">Jenis Hewan</string>
+    <string name="label_tanggal_lahir">Tanggal Lahir (YYYY-MM-DD)</string>
+    <string name="label_harga">Harga</string>
+    <string name="label_status">Status</string>
+
+    <string name="btn_tambah">Tambah Data</string>
+    <string name="btn_simpan">Simpan</string>
+    <string name="btn_perbarui">Perbarui</string>
+    <string name="btn_edit">Edit</string>
+    <string name="btn_hapus">Hapus</string>
+    <string name="btn_batal">Batal</string>
+    <string name="btn_coba_lagi">Coba Lagi</string>
+
+    <!-- Dialog & Konfirmasi -->
+    <string name="dialog_hapus_judul">Hapus Data Hewan</string>
+    <string name="dialog_hapus_pesan">Yakin ingin menghapus data hewan ini? Tindakan ini tidak dapat dibatalkan.</string>
+
+    <!-- State Kosong, Sukses & Error -->
+    <string name="msg_katalog_kosong">Belum ada data katalog hewan.</string>
+    <string name="msg_pencarian_kosong">Data hewan yang dicari tidak ditemukan.</string>
+    <string name="msg_tambah_berhasil">Data hewan berhasil ditambahkan</string>
+    <string name="msg_update_berhasil">Data hewan berhasil diperbarui</string>
+    <string name="msg_hapus_berhasil">Data hewan berhasil dihapus</string>
+
+    <string name="err_field_kosong">Harap lengkapi semua field wajib</string>
+    <string name="err_sesi_berakhir">Sesi berakhir atau tidak terautentikasi. Silakan login ulang.</string>
+    <string name="err_jaringan">Gagal terhubung ke server. Periksa koneksi dan server backend.</string>
+    <string name="err_tidak_diketahui">Terjadi kesalahan yang tidak diketahui</string>
 </resources>
