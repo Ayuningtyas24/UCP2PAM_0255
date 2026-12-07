@@ -37,4 +37,24 @@ class AuthRepository(
                 Result.failure(Exception("Gagal terhubung ke server: ${e.localizedMessage}"))
             }
         }
+
+    suspend fun register(username: String, email: String, password: String): Result<RegisterResponse> =
+        withContext(Dispatchers.IO) {
+            try {
+                val response = apiService.register(RegisterRequest(username, email, password))
+                if (response.isSuccessful && response.body() != null) {
+                    Result.success(response.body()!!)
+                } else {
+                    Result.failure(Exception("Registrasi gagal (${response.code()})"))
+                }
+            } catch (e: Exception) {
+                Result.failure(Exception("Gagal terhubung ke server: ${e.localizedMessage}"))
+            }
+        }
+
+    fun logout() {
+        tokenManager.clearToken()
+    }
+
+    fun isLoggedIn(): Boolean = !tokenManager.getToken().isNullOrEmpty()
 }
