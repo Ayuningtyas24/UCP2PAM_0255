@@ -23,4 +23,10 @@ interface ApiService {
     @POST("auth/register")
     suspend fun register(@Body request: RegisterRequest): Response<RegisterResponse>
 
+    @GET("hewan")
+    suspend fun getAllHewan(): Response<HewanListResponse>
+
+    @GET("hewan/{id}")
+    suspend fun getHewanById(@Path("id") id: Int): Response<HewanDetailResponse>
+
 }
