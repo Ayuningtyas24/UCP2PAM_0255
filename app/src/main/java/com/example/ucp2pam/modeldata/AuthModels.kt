@@ -1,4 +1,4 @@
-package com.example.ucp2pam.data.model
+package com.example.ucp2pam.modeldata
 
 data class LoginRequest(
     val email: String,

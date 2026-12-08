@@ -1,9 +1,9 @@
-package com.example.ucp2pam.ui.viewmodel
+package com.example.ucp2pam.viewmodel
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.viewModelScope
-import com.example.ucp2pam.data.repository.AuthRepository
+import com.example.ucp2pam.repositori.AuthRepository
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow

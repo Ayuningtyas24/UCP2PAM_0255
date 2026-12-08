@@ -1,11 +1,11 @@
-package com.example.ucp2pam.data.repository
+package com.example.ucp2pam.repositori
 
-import com.example.ucp2pam.data.local.TokenManager
-import com.example.ucp2pam.data.model.LoginRequest
-import com.example.ucp2pam.data.model.LoginResponse
-import com.example.ucp2pam.data.model.RegisterRequest
-import com.example.ucp2pam.data.model.RegisterResponse
-import com.example.ucp2pam.data.remote.ApiService
+import com.example.ucp2pam.repositori.TokenManager
+import com.example.ucp2pam.modeldata.LoginRequest
+import com.example.ucp2pam.modeldata.LoginResponse
+import com.example.ucp2pam.modeldata.RegisterRequest
+import com.example.ucp2pam.modeldata.RegisterResponse
+import com.example.ucp2pam.apiservice.ApiService
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 

@@ -1,11 +1,11 @@
-package com.example.ucp2pam.data.repository
+package com.example.ucp2pam.repositori
 
-import com.example.ucp2pam.data.model.BaseResponse
-import com.example.ucp2pam.data.model.Hewan
-import com.example.ucp2pam.data.model.HewanDetailResponse
-import com.example.ucp2pam.data.model.HewanListResponse
-import com.example.ucp2pam.data.model.HewanRequest
-import com.example.ucp2pam.data.remote.ApiService
+import com.example.ucp2pam.modeldata.BaseResponse
+import com.example.ucp2pam.modeldata.Hewan
+import com.example.ucp2pam.modeldata.HewanDetailResponse
+import com.example.ucp2pam.modeldata.HewanListResponse
+import com.example.ucp2pam.modeldata.HewanRequest
+import com.example.ucp2pam.apiservice.ApiService
 import retrofit2.Response
 
 interface HewanRepository {

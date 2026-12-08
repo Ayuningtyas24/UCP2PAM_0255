@@ -1,7 +1,7 @@
-package com.example.ucp2pam.data.remote
+package com.example.ucp2pam.apiservice
 
 import android.content.Context
-import com.example.ucp2pam.data.local.TokenManager
+import com.example.ucp2pam.repositori.TokenManager
 import okhttp3.Interceptor
 import okhttp3.OkHttpClient
 import okhttp3.logging.HttpLoggingInterceptor

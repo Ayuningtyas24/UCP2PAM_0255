@@ -1,13 +1,13 @@
-package com.example.ucp2pam.data.remote
+package com.example.ucp2pam.apiservice
 
-import com.example.ucp2pam.data.model.BaseResponse
-import com.example.ucp2pam.data.model.HewanDetailResponse
-import com.example.ucp2pam.data.model.HewanListResponse
-import com.example.ucp2pam.data.model.HewanRequest
-import com.example.ucp2pam.data.model.LoginRequest
-import com.example.ucp2pam.data.model.LoginResponse
-import com.example.ucp2pam.data.model.RegisterRequest
-import com.example.ucp2pam.data.model.RegisterResponse
+import com.example.ucp2pam.modeldata.BaseResponse
+import com.example.ucp2pam.modeldata.HewanDetailResponse
+import com.example.ucp2pam.modeldata.HewanListResponse
+import com.example.ucp2pam.modeldata.HewanRequest
+import com.example.ucp2pam.modeldata.LoginRequest
+import com.example.ucp2pam.modeldata.LoginResponse
+import com.example.ucp2pam.modeldata.RegisterRequest
+import com.example.ucp2pam.modeldata.RegisterResponse
 import retrofit2.Response
 import retrofit2.http.Body
 import retrofit2.http.DELETE

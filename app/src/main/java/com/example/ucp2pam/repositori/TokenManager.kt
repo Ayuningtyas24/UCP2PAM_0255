@@ -1,4 +1,4 @@
-package com.example.ucp2pam.data.local
+package com.example.ucp2pam.repositori
 
 import android.content.Context
 import android.content.SharedPreferences

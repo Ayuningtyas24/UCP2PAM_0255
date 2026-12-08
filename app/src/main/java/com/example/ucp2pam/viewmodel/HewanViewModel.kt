@@ -1,4 +1,4 @@
-package com.example.ucp2pam.ui.viewmodel
+package com.example.ucp2pam.viewmodel
 
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -6,9 +6,9 @@ import androidx.compose.runtime.setValue
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.viewModelScope
-import com.example.ucp2pam.data.model.Hewan
-import com.example.ucp2pam.data.model.HewanRequest
-import com.example.ucp2pam.data.repository.HewanRepository
+import com.example.ucp2pam.modeldata.Hewan
+import com.example.ucp2pam.modeldata.HewanRequest
+import com.example.ucp2pam.repositori.HewanRepository
 import kotlinx.coroutines.launch
 import retrofit2.HttpException
 import java.io.IOException
