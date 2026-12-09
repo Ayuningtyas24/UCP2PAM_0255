@@ -10,6 +10,7 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Clear
 import androidx.compose.material.icons.filled.DateRange
 import androidx.compose.material3.Button
 import androidx.compose.material3.DatePicker
@@ -104,8 +105,15 @@ fun KatalogFormScreen(
                 readOnly = true,
                 label = { Text(stringResource(R.string.label_tanggal_lahir)) },
                 trailingIcon = {
-                    IconButton(onClick = { showDatePicker = true }) {
-                        Icon(Icons.Default.DateRange, contentDescription = "Pilih Tanggal")
+                    Row {
+                        if (formState.tanggalLahir.isNotEmpty()) {
+                            IconButton(onClick = { viewModel.updateFormState(formState.copy(tanggalLahir = "")) }) {
+                                Icon(Icons.Default.Clear, contentDescription = "Hapus Tanggal")
+                            }
+                        }
+                        IconButton(onClick = { showDatePicker = true }) {
+                            Icon(Icons.Default.DateRange, contentDescription = "Pilih Tanggal")
+                        }
                     }
                 },
                 singleLine = true,
