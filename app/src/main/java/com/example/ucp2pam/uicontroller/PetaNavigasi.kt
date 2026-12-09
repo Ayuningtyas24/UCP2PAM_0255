@@ -19,10 +19,12 @@ import com.example.ucp2pam.uicontroller.route.DestinasiEdit
 import com.example.ucp2pam.uicontroller.route.DestinasiEntry
 import com.example.ucp2pam.uicontroller.route.DestinasiKatalog
 import com.example.ucp2pam.uicontroller.route.DestinasiLogin
+import com.example.ucp2pam.uicontroller.route.DestinasiRegister
 import com.example.ucp2pam.view.KatalogDetailScreen
 import com.example.ucp2pam.view.KatalogFormScreen
 import com.example.ucp2pam.view.KatalogListScreen
 import com.example.ucp2pam.view.LoginScreen
+import com.example.ucp2pam.view.RegisterScreen
 import com.example.ucp2pam.viewmodel.HewanViewModel
 import com.example.ucp2pam.viewmodel.HewanViewModelFactory
 import com.example.ucp2pam.viewmodel.LoginViewModel
@@ -64,7 +66,19 @@ fun TernakKuApp(
                     navController.navigate(DestinasiKatalog.route) {
                         popUpTo(DestinasiLogin.route) { inclusive = true }
                     }
+                },
+                onNavigateToRegister = {
+                    loginViewModel.resetState()
+                    navController.navigate(DestinasiRegister.route)
                 }
+            )
+        }
+
+        composable(DestinasiRegister.route) {
+            RegisterScreen(
+                viewModel = loginViewModel,
+                onRegisterSuccess = { navController.popBackStack() },
+                onNavigateBack = { navController.popBackStack() }
             )
         }
 
