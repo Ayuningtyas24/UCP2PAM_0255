@@ -147,7 +147,7 @@ private fun DetailHewanContent(
                 DetailRow(label = stringResource(R.string.label_jenis_hewan), value = hewan.jenis)
                 DetailRow(
                     label = stringResource(R.string.label_tanggal_lahir),
-                    value = hewan.tanggal_lahir ?: "-"
+                    value = hewan.tanggal_lahir?.takeIf { it.isNotBlank() } ?: "-"
                 )
                 DetailRow(label = stringResource(R.string.label_harga), value = "Rp ${hewan.harga}")
                 DetailRow(label = stringResource(R.string.label_status), value = hewan.status)
